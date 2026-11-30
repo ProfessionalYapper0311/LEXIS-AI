@@ -1,0 +1,6 @@
+# Testing
+pytest
+pytest-asyncio
+
+# Code quality
+ruff

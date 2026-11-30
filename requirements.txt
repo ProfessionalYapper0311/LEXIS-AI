@@ -1,0 +1,26 @@
+# Core API
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+
+# Database: PostgreSQL + pgvector
+psycopg[binary,pool]
+pgvector
+
+# Google Gemini
+google-genai>=1.0.0
+
+# Agent orchestration
+langgraph
+
+# Document ingestion
+pypdf
+python-docx
+
+# AWS integrations
+boto3
+
+# HTTP client and configuration
+httpx
+python-dotenv
